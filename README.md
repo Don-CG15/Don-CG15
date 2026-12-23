@@ -15,12 +15,12 @@
 
 <table>
   <tr>
-    <td align="center" width="16%"><img src="./assets/cluedog.png" width="84" alt=""><br><b>ClueBot</b><br><sub>Leads the pack</sub></td>
-    <td align="center" width="16%"><img src="./assets/adsdog.png" width="84" alt=""><br><b>Adsdog</b><br><sub>Runs the ads</sub></td>
-    <td align="center" width="16%"><img src="./assets/creativedog.png" width="84" alt=""><br><b>CreativeDog</b><br><sub>Makes the videos</sub></td>
-    <td align="center" width="16%"><img src="./assets/copydog.png" width="84" alt=""><br><b>CopyDog</b><br><sub>Writes the copy</sub></td>
-    <td align="center" width="16%"><img src="./assets/datadog.png" width="84" alt=""><br><b>Datadog</b><br><sub>Builds the reports</sub></td>
-    <td align="center" width="16%"><img src="./assets/cashdog.png" width="84" alt=""><br><b>CashDog</b><br><sub>Tracks budgets</sub></td>
+    <td align="center" width="16%"><img src="./assets/cluedog.png" width="84" alt="ClueBot mascot"><br><b>ClueBot</b><br><sub>Leads the pack</sub></td>
+    <td align="center" width="16%"><img src="./assets/adsdog.png" width="84" alt="Adsdog mascot"><br><b>Adsdog</b><br><sub>Runs the ads</sub></td>
+    <td align="center" width="16%"><img src="./assets/creativedog.png" width="84" alt="CreativeDog mascot"><br><b>CreativeDog</b><br><sub>Makes the videos</sub></td>
+    <td align="center" width="16%"><img src="./assets/copydog.png" width="84" alt="CopyDog mascot"><br><b>CopyDog</b><br><sub>Writes the copy</sub></td>
+    <td align="center" width="16%"><img src="./assets/datadog.png" width="84" alt="Datadog mascot"><br><b>Datadog</b><br><sub>Builds the reports</sub></td>
+    <td align="center" width="16%"><img src="./assets/cashdog.png" width="84" alt="CashDog mascot"><br><b>CashDog</b><br><sub>Tracks budgets</sub></td>
   </tr>
 </table>
 
